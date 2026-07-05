@@ -1,0 +1,56 @@
+The front page hamburger is not functioning and also the patient portal dashboard does not have header so put exactly the same header that's on the rest pages. 
+
+There should be a admin access too and I should be able to access the admin access by putting this (adminyoume2205) on the last name box on the consultation form and it will just open the admin access immediately.  I don't need to fill the full details on that page before it opens.    And what should be on that admin access is a list of all the patients. The patient consultation details should show there except the picture they uploaded in the body assessment.   And also i should be able to put price for the procedure they selected.  And then there should account settings there too.  In that account settings I should be able to add more procedures and delete existing ones in that What procedure are you interested in? Box on the consultation form and I should be able to add and delete it and also there should be a place where I can add a general price for all the procedures.  And also add before and after to the hamburger And in that account settings I should be able to add a procedure name and upload a picture of that picture and press save Just like BBL then a picture of bbl before and after under and then any body that click it will see all the procedures I put there .  And also there should be a on and off button close to the picture if I press on the picture will show under that FREE VIRTUAL CONSULTATION button.  I can on as many as I want.  Then on the admin access on each patient, I should be able to set the WhatsApp Number on that chat with doctor and support chat that the website will carry the to if. They click it.  That chat with doctor should have a button if I have not approved it and they press it on their patient portal it should show book your appointment to chat with your doctor thank you!    While if I have approved it it should carry the person to the number on WhatsApp.   
+
+And also.  That Red white banner on the front page that is rectangle,  I should be able to upload a new one and it will fit that same box on the admin access once there's a new promotion.  
+
+Then that hamburger menu if I press it. It should show. Location if they press it it should show all these location ( Atlanta
+Austin
+Baltimore
+Charlotte
+Chicago
+Dallas
+Denver
+Houston
+Las Vegas
+Miami
+New York City
+Phoenix
+Tampa ) and if they press any of them nothing should show just make this a static text field only.  , surgeons ( if they click it, iy should show all the list of the surgeons ( Nia Banks, MD
+Joel Bronstein, MD
+Gregory Caputy, MD
+Rambod Charepoo, MD
+Sola Fasusi, MD
+Kerry Fine, DO
+Abel Giorgis, MD
+David Gray, MD
+Michael Gross, MD
+Shady Hayek, MD
+Jeffrey Horowitz, MD
+Kent Hughes, MD
+Aviv Kramer, MD
+Derek Lou, MD
+Martin Morse, MD
+Marc Orlando, MD
+Maria Patino, MD
+Aneesh Penukonda, MD
+John Poser, MD
+Arthur Roze, DO
+Marc Sarcia, MD
+Robert Schnarrs, MD
+Carlton Scroggins, MD
+Tamer Shtayyeh, DO
+Dana Towle, MD
+Fredrick Valauri, MD
+Steven Vuu, MD
+Xiaoti Xu, MD
+Patty Young, MD
+Georgios Ziakas, MD ) make this a static text field only too. , Patient portal ( if they press this it should show email and password to login and also show sign up the sign up should consist of full name email password confirm password) then if they fill this filled it will show them their patient dashboard
+
+Then that our story will show ( At Mia Aesthetics Surgery Clinic, we are committed to delivering exceptional aesthetic care through advanced surgical techniques, personalized treatment plans, and a patient-centered approach. Our mission is to help every client achieve natural, refined results with confidence and safety at the forefront.) 
+
+Then that foundation will show ( Mia Aesthetics was founded in 2017 in Miami, Florida, with a vision to make cosmetic surgery more accessible while maintaining high standards of medical care. What began as a single practice quickly grew into a multi-location plastic surgery network across the United States. Built on a foundation of board-certified surgeons, advanced techniques, and patient-focused care, the organization expanded in response to growing demand for safe, high-quality aesthetic procedures such as liposuction, body contouring, and breast surgery. Today, Mia Aesthetics is recognized as a leading name in cosmetic surgery, combining medical expertise with modern surgical innovation to serve patients nationwide.) 
+
+Then that preferred language will show English and Spanish to select one.  If they select Spanish every thing written on the website should translate to Spanish apart from the admin access.    
+
+Then as for the shop and creator hub there should be a place on the admin access where I will put a link there and if they click any of them, it will carry them to that link but if I don’t put any link and they click it, it will say not available at the moment.
