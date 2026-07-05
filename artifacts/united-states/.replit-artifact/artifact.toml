@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "United States"
+version = "1.0.0"
+id = "artifacts/united-states"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18664
+
+[services.development]
+run = "pnpm --filter @workspace/united-states run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/united-states", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/united-states/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18664"
+BASE_PATH = "/"
